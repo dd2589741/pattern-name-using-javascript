@@ -1,0 +1,67 @@
+let n=5;
+for(let i=1;i<=n;i++){
+    let a='';
+    let b='';
+    
+    for(let j=1;j<=n;j++){
+        if(i===1||i===n||j===2||j===n){
+            a=a+"* ";   
+        }
+     else{
+          a=a+"  "
+     }
+}
+for(let j=1;j<=2;j++){
+    a=a+" "
+}
+for(let j=1;j<=n-i;j++){
+    a=a+" "
+}for(let k=1;k<=i+(i-1);k++){
+    if(i===3||k===1||k===i+(i-1)){
+    
+        a=a+"*"
+
+    }else{
+        a=a+" "
+    }
+    
+}
+for(let j=1;j<=(n-i)+2;j++){
+    a=a+" "
+}
+for(let j=1;j<=n;j++){
+    if(j===1){
+     a=a+"*";
+    }
+}
+for(let j=1;j<=i-1;j++){
+    a=a+"  ";
+}
+for(let j=1;j<=1;j++){
+    a=a+"*"
+}
+for(let j=1;j<=(n-i);j++){
+    a=a+"  ";
+}
+for(let j=1;j<=1;j++){
+    a=a+"*"
+}
+for(let j=1;j<=2;j++){
+    a=a+"  "
+}
+for(let j=1;j<=n;j++){
+    if(i===1||i===n||j===(n+1)/2){
+        a=a+"*"
+    }else{
+        a=a+" "
+    }
+}
+console.log(a);
+
+}
+
+
+
+
+    
+
